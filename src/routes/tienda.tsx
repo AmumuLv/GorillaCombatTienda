@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { ProductCard } from "@/components/site/ProductCard";
 import { categorias, productos, type Categoria } from "@/data/products";
 
-type TiendaSearch = { cat?: string };
+type TiendaSearch = { cat?: string | undefined };
 
 export const Route = createFileRoute("/tienda")({
   validateSearch: (search: Record<string, unknown>): TiendaSearch => ({
