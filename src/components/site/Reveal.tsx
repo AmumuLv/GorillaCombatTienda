@@ -18,7 +18,7 @@ export function Reveal({
     if (!el) return;
     const obs = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
+        if (entry && entry.isIntersecting) {
           setVisible(true);
           obs.disconnect();
         }
@@ -50,7 +50,7 @@ export function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
     let frame = 0;
     const obs = new IntersectionObserver(
       ([entry]) => {
-        if (!entry.isIntersecting) return;
+        if (!entry || !entry.isIntersecting) return;
         obs.disconnect();
         const inicio = performance.now();
         const duracion = 1600;
