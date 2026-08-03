@@ -38,7 +38,7 @@ function ArticuloPage() {
       </p>
       <h1 className="mt-3 font-display text-4xl leading-tight sm:text-5xl">{articulo.titulo}</h1>
       <div className="mt-8 space-y-5 text-muted-foreground">
-        {articulo.contenido.map((p) => (
+        {articulo.contenido.map((p: string) => (
           <p key={p}>{p}</p>
         ))}
       </div>

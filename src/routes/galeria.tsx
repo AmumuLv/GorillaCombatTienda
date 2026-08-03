@@ -44,7 +44,7 @@ function Galeria() {
 
       <section className="mx-auto grid max-w-7xl gap-4 px-4 py-16 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((it, i) => (
-          <Reveal key={it.alt} delay={i * 70} className={it.ancho ? "lg:col-span-2" : undefined}>
+          <Reveal key={it.alt} delay={i * 70} className={it.ancho ? "lg:col-span-2" : ""}>
             <figure className="group relative h-72 overflow-hidden bg-ink">
               <img
                 src={it.src}
