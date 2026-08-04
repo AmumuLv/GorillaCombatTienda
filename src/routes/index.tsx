@@ -19,12 +19,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Entrena Boxeo, Muay Thai, MMA y Jiu-Jitsu con entrenadores certificados y compra equipamiento original en la tienda Gorilla Combat.",
+          "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat.",
       },
       { property: "og:title", content: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
       {
         property: "og:description",
-        content: "Disciplina, técnica y equipamiento profesional. Academia y tienda deportiva desde el 2010.",
+        content: "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat.",
       },
     ],
   }),

@@ -82,20 +82,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Gorilla Combat | Academia y Tienda Deportiva" },
+      { title: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
       {
         name: "description",
         content:
-          "Academia de Boxeo, Muay Thai, MMA y Jiu-Jitsu y tienda deportiva premium. Entrena con entrenadores certificados y equípate con productos originales.",
+          "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat.",
       },
       { name: "author", content: "Gorilla Combat" },
-      { property: "og:title", content: "Gorilla Combat | Academia y Tienda Deportiva" },
+      { property: "og:title", content: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
       {
         property: "og:description",
-        content: "Boxeo, Muay Thai, MMA y Jiu-Jitsu desde el 2010. Academia y tienda deportiva premium.",
+        content: "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
+      { name: "twitter:description", content: "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/13dc2e7f-8be7-47b6-bd95-8ae55ce8268a" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/13dc2e7f-8be7-47b6-bd95-8ae55ce8268a" },
     ],
     links: [
       {
