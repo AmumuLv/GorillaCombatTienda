@@ -1,0 +1,2 @@
+- [ ] Restore Gorilla Combat as the preview's main site, preserving the current SIGESTI source where possible.
+- [ ] Verify the restored preview and complete the required package security update.
