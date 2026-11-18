@@ -11,11 +11,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { CartProvider } from "@/lib/cart";
-import { CartDrawer } from "@/components/site/CartDrawer";
-import { Header } from "@/components/site/Header";
-import { Footer } from "@/components/site/Footer";
 import { Toaster } from "@/components/ui/sonner";
+import { StoreProvider } from "@/lib/sigesti/store";
 
 function NotFoundComponent() {
   return (
@@ -82,24 +79,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
+      { title: "SIGESTI CASMA | Sistema de Gestión de Servicios de TI" },
       {
         name: "description",
         content:
-          "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat.",
+          "Sistema de Gestión de Servicios de TI para el área de Informática (prototipo con datos demo).",
       },
-      { name: "author", content: "Gorilla Combat" },
-      { property: "og:title", content: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
+      { name: "author", content: "SIGESTI CASMA" },
+      { property: "og:title", content: "SIGESTI CASMA | Sistema de Gestión de Servicios de TI" },
       {
         property: "og:description",
-        content: "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat.",
+        content: "Sistema de Gestión de Servicios de TI para el área de Informática (prototipo con datos demo).",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Gorilla Combat | Academia de Combate y Tienda Deportiva" },
-      { name: "twitter:description", content: "Entrena Boxeo, MMA y Jiu-Jitsu con el entrenador Franco y compra equipamiento original en la tienda Gorilla Combat." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/13dc2e7f-8be7-47b6-bd95-8ae55ce8268a" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/13dc2e7f-8be7-47b6-bd95-8ae55ce8268a" },
+      { name: "twitter:title", content: "SIGESTI CASMA | Sistema de Gestión de Servicios de TI" },
+      { name: "twitter:description", content: "Sistema de Gestión de Servicios de TI para el área de Informática (prototipo con datos demo)." },
     ],
     links: [
       {
@@ -123,7 +118,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es">
       <head>
         <HeadContent />
       </head>
@@ -140,18 +135,10 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <CartProvider>
-        <div className="flex min-h-screen flex-col">
-          <Header />
-          <main className="flex-1">
-            {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-            <Outlet />
-          </main>
-          <Footer />
-        </div>
-        <CartDrawer />
+      <StoreProvider>
+        <Outlet />
         <Toaster />
-      </CartProvider>
+      </StoreProvider>
     </QueryClientProvider>
   );
 }
